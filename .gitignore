@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Python (if tooling added)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large downloads staging — use raw/ with intent instead
+/tmp-downloads/
